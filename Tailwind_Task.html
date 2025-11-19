@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Cards & Form</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6">
+
+    <!-- Responsive 3-Card Layout -->
+    <div class="grid gap-6 sm:grid-cols-2 md:grid-cols-3 mb-12">
+        <!-- Card 1: Nature -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-2xl transition-shadow duration-300">
+            <img class="w-full h-48 object-cover" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Nature">
+            <div class="p-6">
+                <h2 class="text-xl font-semibold mb-2">Nature Beauty</h2>
+                <p class="text-gray-600 mb-4">Explore the stunning beauty of nature with breathtaking landscapes and serene environments.</p>
+                <button class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 transition">Learn More</button>
+            </div>
+        </div>
+
+        <!-- Card 2: Technology -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-2xl transition-shadow duration-300">
+            <img class="w-full h-48 object-cover" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Technology">
+            <div class="p-6">
+                <h2 class="text-xl font-semibold mb-2">Tech Innovations</h2>
+                <p class="text-gray-600 mb-4">Stay ahead with the latest technology trends and innovative solutions shaping the future.</p>
+                <button class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600 transition">Learn More</button>
+            </div>
+        </div>
+
+        <!-- Card 3: Travel -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-2xl transition-shadow duration-300">
+            <img class="w-full h-48 object-cover" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Travel">
+            <div class="p-6">
+                <h2 class="text-xl font-semibold mb-2">Travel Destinations</h2>
+                <p class="text-gray-600 mb-4">Discover amazing places around the world and plan your next unforgettable adventure.</p>
+                <button class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600 transition">Learn More</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Simple Form -->
+    <form class="max-w-md mx-auto bg-white p-6 rounded-xl shadow-md border border-gray-200">
+        <h2 class="text-2xl font-semibold mb-4">Contact Us</h2>
+        
+        <label class="block mb-2 font-medium text-gray-700" for="name">Name</label>
+        <input type="text" id="name" placeholder="Your Name"
+            class="w-full mb-4 px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-blue-400 hover:border-gray-500 transition">
+
+        <label class="block mb-2 font-medium text-gray-700" for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com"
+            class="w-full mb-4 px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-blue-400 hover:border-gray-500 transition">
+
+        <label class="block mb-2 font-medium text-gray-700" for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Your message"
+            class="w-full mb-4 px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-blue-400 hover:border-gray-500 transition"></textarea>
+
+        <button type="submit" class="bg-blue-500 text-white px-6 py-2 rounded hover:bg-blue-600 transition">Send Message</button>
+    </form>
+
+</body>
+</html>
