@@ -44,10 +44,9 @@
 }
 
 .bigContent {
-    margin: 70px 40px 0px 40px;
+    margin: 70px 20px 0px 20px;
     padding: 100px;
     text-align: center;
-    /* background-color: red; */
     border-radius: 20px;
     background-image: url(https://i.pinimg.com/1200x/d1/bf/d6/d1bfd66153791cedd887abfa53be2102.jpg);
 }
@@ -57,15 +56,13 @@
     margin-bottom: 40px;
 }
 
-/* .title h1 {
-    line-height: 0.9;
-    margin: 0;
-} */
 
 .title h1 {
+    line-height: 0.9;
+    margin: 0;
     transform: skewX(-10deg);
     color: #fff;
-    font-size: 100px;
+    font-size: 150px;
 
     text-shadow:
         1px 1px 0 #005f73,
@@ -80,11 +77,56 @@
     align-items: center;
 }
 
+
 .welcome p {
-    background-color: #EAEAEA;
-    color: rgb(0, 145, 255);
+    background-color: yellow;
+    color: black;
     border-radius: 20px;
     padding: 10px 50px;
     display: inline-block;
     font-weight: bold;
+}
+
+/* Card layout and shadow effect */
+.card {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.card1, .card2, .card3 {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.18), 0 1.5px 4px rgba(0,0,0,0.12);
+    width: 300px;
+    padding: 0 0 20px 0;
+    text-align: center;
+    transition: box-shadow 0.3s;
+}
+
+.card1:hover, .card2:hover, .card3:hover {
+    box-shadow: 0 16px 32px rgba(0,0,0,0.22), 0 3px 8px rgba(0,0,0,0.16);
+}
+
+.card h2 {
+    margin: 16px 0 10px 0;
+    font-size: 1.5em;
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 18px;
+    background: #1976d2;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(25, 118, 210, 0.15);
+    transition: background 0.2s;
+}
+
+.card-link:hover {
+    background: #0d47a1;
 }
