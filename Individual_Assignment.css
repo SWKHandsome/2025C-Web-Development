@@ -44,7 +44,7 @@
 }
 
 .bigContent {
-    margin: 100px 20px 0px 20px;
+    margin: 70px 40px 0px 40px;
     padding: 100px;
     text-align: center;
     /* background-color: red; */
@@ -53,11 +53,38 @@
 }
 
 .title {
-    font-size: 80px;
+    /* font-size: 70px; */
     margin-bottom: 40px;
 }
 
-.title h1 {
-    line-height: 1;
+/* .title h1 {
+    line-height: 0.9;
     margin: 0;
+} */
+
+.title h1 {
+    transform: skewX(-10deg);
+    color: #fff;
+    font-size: 100px;
+
+    text-shadow:
+        1px 1px 0 #005f73,
+        2px 2px 0 #0a9396,
+        3px 3px 0 #94d2bd,
+        4px 4px 0 #e9d8a6,
+        5px 5px 0 #ee9b00;
+}
+
+.welcome {
+    text-align: center;
+    align-items: center;
+}
+
+.welcome p {
+    background-color: #EAEAEA;
+    color: rgb(0, 145, 255);
+    border-radius: 20px;
+    padding: 10px 50px;
+    display: inline-block;
+    font-weight: bold;
 }
