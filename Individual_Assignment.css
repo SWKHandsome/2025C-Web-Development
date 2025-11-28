@@ -87,11 +87,10 @@
     font-weight: bold;
 }
 
-/* Card layout and shadow effect */
 .card {
     display: flex;
     justify-content: center;
-    gap: 30px;
+    gap: 150px;
     margin: 40px 0;
 }
 
@@ -100,7 +99,7 @@
     border-radius: 10px;
     box-shadow: 0 8px 24px rgba(0,0,0,0.18), 0 1.5px 4px rgba(0,0,0,0.12);
     width: 300px;
-    padding: 0 0 20px 0;
+    padding-bottom: 20px;
     text-align: center;
     transition: box-shadow 0.3s;
 }
@@ -112,6 +111,11 @@
 .card h2 {
     margin: 16px 0 10px 0;
     font-size: 1.5em;
+}
+
+.card img {
+    width:100%;
+    border-radius:10px 10px 0 0;
 }
 
 .card-link {
