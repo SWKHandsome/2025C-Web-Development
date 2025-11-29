@@ -125,22 +125,6 @@ body {
     border-radius:10px 10px 0 0;
 }
 
-.card-link {
-    /* display: inline-block;
-    margin-top: 10px;
-    padding: 8px 18px;
-    background: #1976d2;
-    color: #fff;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: bold;
-    box-shadow: 0 2px 6px rgba(25, 118, 210, 0.15);
-    transition: background 0.2s; */
-}
-
-/* .card-link:hover {
-    background: #0d47a1;
-} */
 
 .card-icon {
     font-size:48px; 
@@ -183,7 +167,8 @@ body {
     border-top-right-radius: 20px;
     border-bottom-right-radius: 20px;
     box-shadow: 0 8px 24px rgba(0,0,0,0.18), 0 1.5px 4px rgba(0,0,0,0.12);
-    width: 350px;
+    max-width: 350px;
+    height: auto;
     padding-top: 20px;
     padding-bottom: 20px;
     text-align: center;
@@ -195,7 +180,7 @@ body {
     font-size: 1rem;
     line-height: 1.6;
     color: #333;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
 }
 
 .imageDecriptionTime {
@@ -203,3 +188,34 @@ body {
     bottom: 0;
 }
 
+.aboutMe {
+    background: #fff;
+    margin: 100px 200px;
+    padding: 100px 0px;
+    border-radius: 20px;
+}
+
+.aboutImg {
+    display: flex;
+    justify-content: center;
+}
+
+.aboutImg img {
+    max-width: 100%;
+    height: auto;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.aboutDetail {
+   
+}
+
+.aboutDetail h1 {
+    font-size: 50px;
+    text-align: left;
+}
+
+.aboutDetail p {
+    margin-top: 50px;
+}
