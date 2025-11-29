@@ -7,6 +7,11 @@
     scroll-behavior: smooth;
 }
 
+body {
+    background-image: url(https://i.pinimg.com/1200x/d1/bf/d6/d1bfd66153791cedd887abfa53be2102.jpg);
+
+}
+
 .navBar {
     display: flex;
     justify-content: space-between;
@@ -48,7 +53,7 @@
     padding: 100px;
     text-align: center;
     border-radius: 20px;
-    background-image: url(https://i.pinimg.com/1200x/d1/bf/d6/d1bfd66153791cedd887abfa53be2102.jpg);
+    /* background-image: url(https://i.pinimg.com/1200x/d1/bf/d6/d1bfd66153791cedd887abfa53be2102.jpg); */
 }
 
 .title {
@@ -62,7 +67,7 @@
     margin: 0;
     transform: skewX(-10deg);
     color: #fff;
-    font-size: 150px;
+    font-size: 200px;
 
     text-shadow:
         1px 1px 0 #005f73,
@@ -85,20 +90,22 @@
     padding: 10px 50px;
     display: inline-block;
     font-weight: bold;
+    font-size: 20px;
 }
 
 .card {
     display: flex;
     justify-content: center;
     gap: 150px;
-    margin: 40px 0;
+    margin: 40px 0px;
 }
 
 .card1, .card2, .card3 {
     background: #fff;
     border-radius: 10px;
     box-shadow: 0 8px 24px rgba(0,0,0,0.18), 0 1.5px 4px rgba(0,0,0,0.12);
-    width: 300px;
+    width: 350px;
+    padding-top: 20px;
     padding-bottom: 20px;
     text-align: center;
     transition: box-shadow 0.3s;
@@ -110,7 +117,7 @@
 
 .card h2 {
     margin: 16px 0 10px 0;
-    font-size: 1.5em;
+    font-size: 2em;
 }
 
 .card img {
@@ -119,7 +126,7 @@
 }
 
 .card-link {
-    display: inline-block;
+    /* display: inline-block;
     margin-top: 10px;
     padding: 8px 18px;
     background: #1976d2;
@@ -128,9 +135,71 @@
     text-decoration: none;
     font-weight: bold;
     box-shadow: 0 2px 6px rgba(25, 118, 210, 0.15);
-    transition: background 0.2s;
+    transition: background 0.2s; */
 }
 
-.card-link:hover {
+/* .card-link:hover {
     background: #0d47a1;
+} */
+
+.card-icon {
+    font-size:48px; 
+    text-align:center; 
+    margin-bottom:30px;
 }
+
+.card-desc {
+    margin: 30px 50px;
+}
+
+.recentActivity {
+    margin: 100px 0px ;
+
+}
+
+.recentActivityTitle {
+    margin-bottom: 30px;
+    margin-left: 13%;
+}
+
+.recentActivityImage {
+    display: flex;
+    justify-content: center;
+}
+
+.recentActivityImage img {
+    width: 20%;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.18), 0 1.5px 4px rgba(0,0,0,0.12);
+
+}
+
+.img1 {
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.imageDecription {
+    background: #fff;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.18), 0 1.5px 4px rgba(0,0,0,0.12);
+    width: 350px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.imageDecription p {
+    margin: 20px;
+    text-align: justify;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.imageDecriptionTime {
+    margin: auto;
+    bottom: 0;
+}
+
