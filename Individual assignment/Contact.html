@@ -35,6 +35,19 @@
             <label for="message">Message:</label>
             <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
 
+            <label for="audio-feedback">Do you like this portfolio?</label>
+            <input type="radio" id="like" name="audio-feedback" value="like">
+            <label for="like">Yes</label>
+            <input type="radio" id="dislike" name="audio-feedback" value="dislike">
+            <label for="dislike">No</label>
+
+            <label for="position">Your Position:</label>
+            <select id="position" name="position">
+                <option value="student">Student</option>
+                <option value="teacher">Teacher</option>
+                <option value="other">Other</option>
+            </select>
+
             <button type="submit">Submit</button>
         </form>
 
