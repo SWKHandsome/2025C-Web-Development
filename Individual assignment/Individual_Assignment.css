@@ -188,34 +188,226 @@ body {
     bottom: 0;
 }
 
-.aboutMe {
-    background: #fff;
-    margin: 100px 200px;
-    padding: 100px 0px;
-    border-radius: 20px;
-}
-
 .aboutImg {
+    background: #fff;
+    margin: 100px 400px;
+    border-radius: 20px;
     display: flex;
     justify-content: center;
+    padding: 50px 0px 50px 100px;
 }
 
 .aboutImg img {
     max-width: 100%;
+    width: 30%;
     height: auto;
-    border-top-left-radius: 20px;
-    border-bottom-left-radius: 20px;
 }
 
 .aboutDetail {
-   
+    padding-left: 30px;
+    margin-top: 10%;
 }
-
 .aboutDetail h1 {
     font-size: 50px;
     text-align: left;
 }
 
+.aboutDetail h2 {
+    margin-top: 20px;
+    font-size: 30px;
+    color: rgb(4, 4, 168);
+}
+
+.aboutDetail hr {
+    height: 5px;
+    border: none;
+    background-color: black;
+    width: 230px;
+}
+
 .aboutDetail p {
-    margin-top: 50px;
+    margin-top: 40px;
+    margin-right: 50px;
+}
+
+.aboutAcademic {
+    background: #fff;
+    margin: 0px 400px;
+    border-radius: 20px;
+    padding: 50px 50px 50px 50px;
+}
+
+.aboutAcademic h1 {
+    color: rgb(4, 4, 168);
+}
+
+.aboutAcademic ul {
+    margin-left: 20px;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.aboutAcademic li {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 17px;
+
+}
+
+.aboutSkill {
+    background: #fff;
+    margin: 100px 400px 0px 400px;
+    border-radius: 20px;
+    padding: 50px 50px 50px 50px;
+}
+
+.aboutSkill h1 {
+    color: rgb(4, 4, 168);
+}
+
+.aboutSkill ul {
+    margin-left: 20px;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.aboutSkill li {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.aboutInterest {
+    background: #fff;
+    margin: 100px 400px 200px 400px;
+    border-radius: 20px;
+    padding: 50px 50px 50px 50px;
+}
+
+.aboutInterest h1 {
+    color: rgb(4, 4, 168);
+}
+
+.aboutInterest ul {
+    margin-left: 20px;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.aboutInterest li {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.projects-container {
+    max-width: 800px;
+    margin: 100px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.projects-container header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.projects-container h1 {
+    font-size: 2.5rem;
+    color: #1976d2;
+}
+
+.projects-container .project {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.projects-container h2 {
+    font-size: 1.8rem;
+    color: #0d47a1;
+    margin-bottom: 10px;
+}
+
+.projects-container p {
+    font-size: 1rem;
+    margin: 10px 0;
+}
+
+.projects-container .project-link {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background: #1976d2;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(25, 118, 210, 0.15);
+    transition: background 0.2s;
+}
+
+.projects-container .project-link:hover {
+    background: #0d47a1;
+}
+
+.contact-container {
+    max-width: 800px;
+    margin: 100px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.contact-container header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-container h1 {
+    font-size: 2.5rem;
+    color: #1976d2;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form label {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.contact-form button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: #fff;
+    background: #1976d2;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.contact-form button:hover {
+    background: #0d47a1;
 }
