@@ -188,6 +188,11 @@ body {
     bottom: 0;
 }
 
+
+
+
+
+/* About Page */
 .aboutImg {
     background: #fff;
     margin: 100px 400px;
@@ -303,6 +308,38 @@ body {
     font-size: 17px;
 }
 
+.github-link {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    margin-right: 900px;
+    text-decoration: none;
+    background: #f5f5f5;
+    border-radius: 8px;
+    padding: 8px 16px 8px 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: background 0.2s;
+
+}
+.github-link:hover {
+    background: #e0e0e0;
+}
+.github-link img {
+    width: 32px;
+    height: 32px;
+    margin-right: 8px;
+}
+.github-link span {
+    color: #1976d2;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+
+
+
+
+/* project Page */
 .projects-container {
     max-width: 800px;
     margin: 100px auto;
@@ -386,6 +423,11 @@ body {
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 
+
+
+
+
+/* Contact Page */
 .contact-container {
     max-width: 800px;
     margin: 100px auto;
@@ -470,3 +512,4 @@ body {
     text-align: center;
     margin-right: 10px;
 }
+
