@@ -36,10 +36,15 @@
             <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
 
             <label for="audio-feedback">Do you like this portfolio?</label>
-            <input type="radio" id="like" name="audio-feedback" value="like">
-            <label for="like">Yes</label>
-            <input type="radio" id="dislike" name="audio-feedback" value="dislike">
-            <label for="dislike">No</label>
+            <div class="radio">
+                <label class="radio">
+                    <input type="radio" name="like"> Yes
+                </label>
+                <label class="radio">
+                    <input type="radio" name="dislike"> No
+                </label>
+            </div>
+
 
             <label for="position">Your Position:</label>
             <select id="position" name="position">
