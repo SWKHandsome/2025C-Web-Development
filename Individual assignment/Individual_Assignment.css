@@ -48,6 +48,47 @@ body {
     color: rgb(2, 51, 97);
 }
 
+.site-footer {
+    background: #0a2a52;
+    color: #ffffff;
+    padding: 24px 16px;
+    margin-top: 40px;
+}
+
+.footer-inner {
+    width: min(1100px, 92%);
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    justify-content: center;
+}
+
+.footer-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    opacity: 0.95;
+}
+
+.footer-nav a:hover {
+    text-decoration: underline;
+    opacity: 1;
+}
+
+.footer-copy {
+    font-size: 0.95rem;
+    opacity: 0.85;
+    margin-top: 100px;
+}
+
 .bigContent {
     margin: 70px 20px 0px 20px;
     padding: 100px;
@@ -110,6 +151,7 @@ body {
     text-align: center;
     transition: box-shadow 0.3s;
 }
+
 
 .card1:hover, .card2:hover, .card3:hover {
     box-shadow: 0 16px 32px rgba(0,0,0,0.22), 0 3px 8px rgba(0,0,0,0.16);
@@ -195,16 +237,16 @@ body {
 /* About Page */
 .aboutImg {
     background: #fff;
-    margin: 100px 400px;
+    margin: 100px 200px;
     border-radius: 20px;
     display: flex;
     justify-content: center;
-    padding: 50px 0px 50px 100px;
+    padding: 50px 100px 50px 100px;
 }
 
 .aboutImg img {
     max-width: 100%;
-    width: 30%;
+    width: 60%;
     height: auto;
 }
 
@@ -237,7 +279,7 @@ body {
 
 .aboutAcademic {
     background: #fff;
-    margin: 0px 400px;
+    margin: 0px 200px;
     border-radius: 20px;
     padding: 50px 50px 50px 50px;
 }
@@ -257,12 +299,11 @@ body {
     margin-top: 10px;
     font-weight: bold;
     font-size: 17px;
-
 }
 
 .aboutSkill {
     background: #fff;
-    margin: 100px 400px 0px 400px;
+    margin: 100px 200px 0px 200px;
     border-radius: 20px;
     padding: 50px 50px 50px 50px;
 }
@@ -286,7 +327,7 @@ body {
 
 .aboutInterest {
     background: #fff;
-    margin: 100px 400px 200px 400px;
+    margin: 100px 200px 200px 200px;
     border-radius: 20px;
     padding: 50px 50px 50px 50px;
 }
@@ -311,18 +352,21 @@ body {
 .github-link {
     display: flex;
     align-items: center;
+    text-align: center;
     margin-top: 20px;
-    margin-right: 900px;
+    margin-right: 0px;
     text-decoration: none;
     background: #f5f5f5;
     border-radius: 8px;
     padding: 8px 16px 8px 16px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.05);
     transition: background 0.2s;
+    display: inline-flex;
 
 }
 .github-link:hover {
     background: #e0e0e0;
+    display: inline-flex;
 }
 .github-link img {
     width: 32px;
@@ -423,6 +467,11 @@ body {
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 
+#project2Img {
+    width: 200px;
+    height: auto;
+}
+
 
 
 
@@ -511,5 +560,16 @@ body {
     align-items: center;
     text-align: center;
     margin-right: 10px;
+}
+
+/* Contact cards */
+.contact-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 24px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
 }
 
