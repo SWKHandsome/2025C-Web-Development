@@ -778,6 +778,11 @@ body {
         text-align: justify;
     }
 
+    .aboutDetail img {
+        width: 30%;
+        height: auto;
+    }
+
     .aboutAcademic, .aboutSkill, .aboutInterest {
         margin: 50px 20px;
         padding: 30px 20px;
