@@ -573,3 +573,296 @@ body {
     justify-content: center;
 }
 
+/* Responsive Design - Media Queries */
+
+/* Tablet (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .navBar {
+        padding: 10px 20px;
+    }
+
+    .navBar nav {
+        margin-left: 0;
+    }
+
+    .navBar nav li {
+        margin: 0 10px;
+    }
+
+    .bigContent {
+        padding: 60px 20px;
+        margin: 70px 10px 0px 10px;
+    }
+
+    .title h1 {
+        font-size: 120px;
+    }
+
+    .card {
+        gap: 50px;
+        flex-wrap: wrap;
+        padding: 0 20px;
+    }
+
+    .card1, .card2, .card3 {
+        width: 300px;
+    }
+
+    .recentActivityImage {
+        flex-wrap: wrap;
+    }
+
+    .recentActivityImage img {
+        width: 30%;
+    }
+
+    .imageDecription {
+        width: 100%;
+        border-radius: 20px;
+        margin-top: 20px;
+    }
+
+    .aboutImg {
+        margin: 100px 50px;
+        padding: 30px 50px;
+    }
+
+    .aboutAcademic, .aboutSkill, .aboutInterest {
+        margin: 100px 50px;
+    }
+
+    .projects-container {
+        padding: 20px;
+    }
+
+    .project-flex {
+        gap: 20px;
+    }
+
+    .contact-container {
+        margin: 100px 20px;
+    }
+}
+
+/* Mobile (up to 767px) */
+@media screen and (max-width: 767px) {
+    .navBar {
+        flex-direction: column;
+        padding: 15px 10px;
+        gap: 10px;
+    }
+
+    .navBar nav {
+        flex-direction: column;
+        gap: 10px;
+        margin-left: 0;
+    }
+
+    .navBar nav li {
+        margin: 5px 0;
+    }
+
+    .bigContent {
+        padding: 40px 15px;
+        margin: 120px 10px 0px 10px;
+    }
+
+    .title h1 {
+        font-size: 60px;
+    }
+
+    .welcome p {
+        padding: 10px 20px;
+        font-size: 16px;
+    }
+
+    .card {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+        padding: 0 10px;
+    }
+
+    .card1, .card2, .card3 {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .recentActivityTitle {
+        margin-left: 5%;
+        font-size: 1.5rem;
+    }
+
+    .recentActivityImage {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 10px;
+    }
+
+    .recentActivityImage img {
+        width: 100%;
+        border-radius: 20px;
+        margin-bottom: 10px;
+    }
+
+    .img1 {
+        border-radius: 20px;
+    }
+
+    .imageDecription {
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    /* About Page Mobile */
+    .aboutImg {
+        flex-direction: column;
+        margin: 100px 20px;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .aboutImg img {
+        width: 100%;
+    }
+
+    .aboutDetail {
+        padding-left: 0;
+        margin-top: 20px;
+    }
+
+    .aboutDetail h1 {
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .aboutDetail hr {
+        margin: 0 auto;
+    }
+
+    .aboutDetail h2 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .aboutDetail p {
+        margin: 20px 0;
+        text-align: justify;
+    }
+
+    .aboutAcademic, .aboutSkill, .aboutInterest {
+        margin: 50px 20px;
+        padding: 30px 20px;
+    }
+
+    .aboutAcademic h1, .aboutSkill h1, .aboutInterest h1 {
+        font-size: 1.5rem;
+    }
+
+    .aboutAcademic li, .aboutSkill li, .aboutInterest li {
+        font-size: 15px;
+    }
+
+    .github-link {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Projects Page Mobile */
+    .projects-container {
+        margin: 100px 10px;
+        padding: 15px;
+    }
+
+    .projects-container h1 {
+        font-size: 2rem;
+    }
+
+    .projects-container h2 {
+        font-size: 1.4rem;
+    }
+
+    .project-flex {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .project-img img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    #project2Img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Contact Page Mobile */
+    .contact-container {
+        margin: 100px 10px;
+        padding: 20px 15px;
+    }
+
+    .contact-container h1 {
+        font-size: 2rem;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form select {
+        font-size: 16px;
+    }
+
+    .radio {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* Footer Mobile */
+    .footer-nav {
+        gap: 12px 16px;
+    }
+
+    .footer-copy {
+        font-size: 0.85rem;
+        text-align: center;
+    }
+}
+
+/* Small Mobile (up to 480px) */
+@media screen and (max-width: 480px) {
+    .title h1 {
+        font-size: 40px;
+    }
+
+    .welcome p {
+        font-size: 14px;
+        padding: 8px 15px;
+    }
+
+    .card1, .card2, .card3 {
+        width: 100%;
+    }
+
+    .aboutDetail h1 {
+        font-size: 28px;
+    }
+
+    .aboutDetail h2 {
+        font-size: 20px;
+    }
+
+    .projects-container h1 {
+        font-size: 1.5rem;
+    }
+
+    .projects-container h2 {
+        font-size: 1.2rem;
+    }
+
+    .contact-container h1 {
+        font-size: 1.5rem;
+    }
+}
+
